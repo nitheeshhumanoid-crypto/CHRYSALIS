@@ -24,9 +24,13 @@ build/
 dist/
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
 *$py.class
+.pytest_cache/
 *.manifest
 *.spec.bak
+.env
 
 # Virtual Environments
 venv/
@@ -81,8 +85,12 @@ ExportedObj/
 *.booproj
 *.svd
 *.pdb
+*.mdb
 *.opendb
 *.VC.db
+*.apk
+*.aab
+*.unitypackage
 .vs/
 .idea/
 
