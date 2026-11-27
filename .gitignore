@@ -1,0 +1,103 @@
+# ==============================================================================
+# Chrysalis Root .gitignore — Unity & Python
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Large Binary Executables & Archives (>100MB exceeds GitHub hard limit)
+# ------------------------------------------------------------------------------
+*.exe
+*.dll
+*.so
+*.dylib
+*.rar
+*.zip
+*.7z
+*.tar.gz
+*.pkg
+*.pyz
+dist.rar
+
+# ------------------------------------------------------------------------------
+# 2. PyInstaller & Python Build Artifacts
+# ------------------------------------------------------------------------------
+build/
+dist/
+__pycache__/
+*.py[cod]
+*$py.class
+*.manifest
+*.spec.bak
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyTorch / Machine Learning Large Model Weights (>100MB)
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+*.ckpt
+*.h5
+
+# ------------------------------------------------------------------------------
+# 3. Unity Generated Folders & Caches
+# ------------------------------------------------------------------------------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Aa]ssetStoreTools*
+
+ChrysalisUnity/[Ll]ibrary/
+ChrysalisUnity/[Tt]emp/
+ChrysalisUnity/[Oo]bj/
+ChrysalisUnity/[Bb]uild/
+ChrysalisUnity/[Bb]uilds/
+ChrysalisUnity/[Ll]ogs/
+ChrysalisUnity/[Uu]ser[Ss]ettings/
+ChrysalisUnity/[Mm]emoryCaptures/
+
+# Visual Studio / Rider / IDE solution and project files
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+
+# Unity crash reports
+sysinfo.txt
+crash*
+
+# ------------------------------------------------------------------------------
+# 4. OS Specific Files
+# ------------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
